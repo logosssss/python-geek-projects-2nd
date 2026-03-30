@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.python-version
+*.log
+
+# Generated artifacts / local debug outputs
+out*.png
+koch_snowflake.png
+flower_curve.png
